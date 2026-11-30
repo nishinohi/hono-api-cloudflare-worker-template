@@ -29,6 +29,6 @@
     "@vitest/coverage-v8": "^4.1.11",
     "oxlint": "^1.94.0",
     "vitest": "^4.1.11",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.168.0"
   }
 }
